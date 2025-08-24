@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nostra-Collections</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Gabarito:wght@400..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Young+Serif&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+
+<body>
+  <div class="navbar-off">
+    <p>Signup and GET 20% OFF on your First order </p>
+  </div>
+  <div class="navbar">
+    <div class="navbar-title">
+      <h1>Nostra</h1>
+    </div>
+    <div class="navbar-desc">
+      <p><a href="index.html">Home</a></p>
+      <p>New Arrival</p>
+      <p>Most Wanted</p>
+      <p>Collections</p>
+      <p><a href="contact.html">Contact Us</a></p>
+    </div>
+    <div class="menu-icon" onclick="toggleMenu()">&#9776;</div>
+  </div>
+
+
+  <div class="collections">
+    <h1>Collecions</h1>
+  </div>
+
+  <div class="controls">
+    <input type="text" id="searchBar" placeholder="Search products...">
+    <select id="filterCategory">
+      <option value="all">All</option>
+      <option value="men">Men</option>
+      <option value="women">Women</option>
+      <option value="kids">Kids</option>
+    </select>
+  </div>
+
+  <!-- 🔹 Products Grid -->
+  <div class="grid" id="productsGrid">
+    <div class="Men">
+      <div class="Men-title">
+        <h1>Men’s</h1>
+      </div>
+      <div class="Men-img">
+        <div>
+          <img src="./Images/c1.jpg" alt="Mens Jacket">
+        </div>
+        <div>
+          <img src="./Images/c2.webp" alt="Mens Jacket">
+        </div>
+        <div>
+          <img src="./Images/c4.avif" alt="Mens Jacket">
+        </div>
+        <div>
+          <img src="./Images/c5.avif" alt="Mens Jacket">
+        </div>
+      </div>
+    </div>
+
+    <div class="Women">
+      <div class="Women-title">
+        <h1>Women</h1>
+      </div>
+      <div class="Women-img">
+        <div><img src="./Images/c6.avif" alt="Mens Jacket"></div>
+        <div><img src="./Images/c7.avif" alt="Mens Jacket"></div>
+        <div><img src="./Images/c8.avif" alt="Mens Jacket"></div>
+        <div><img src="./Images/c9.avif" alt="Mens Jacket"></div>
+      </div>
+    </div>
+
+    <div class="Kids">
+      <div class="Kids-title">
+        <h1>Kids</h1>
+      </div>
+      <div class="kids-img">
+        <div><img src="./Images/c10.avif" alt="Mens Jacket"></div>
+        <div><img src="./Images/c11.webp" alt="Mens Jacket"></div>
+        <div><img src="./Images/c12.webp" alt="Mens Jacket"></div>
+        <div><img src="./Images/c13.webp" alt="Mens Jacket"></div>
+      </div>
+    </div>
+  </div>
+
+
+  <script src="script.js"></script>
+</body>
+
+</html>
+
+
+<style>
+  * {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  background: #f8f8f8;
+  color: #333;
+  line-height: 1.6;
+}
+
+/* -------------------------------
+   Navbar
+---------------------------------*/
+.navbar-off {
+  background: #222;
+  color: #fff;
+  text-align: center;
+  padding: 8px;
+  font-size: 14px;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 30px;
+  background: white;
+  border-bottom: 1px solid #ddd;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.navbar-title h1 {
+  font-family: "Young Serif", serif;
+  color: #222;
+}
+
+.navbar-desc {
+  display: flex;
+  gap: 20px;
+}
+
+.navbar-desc p a,
+.navbar-desc p {
+  text-decoration: none;
+  color: #333;
+  font-weight: 500;
+  transition: color 0.3s ease;
+  cursor: pointer;
+}
+
+.navbar-desc p:hover,
+.navbar-desc p a:hover {
+  color: #ff5722;
+}
+
+.menu-icon {
+  display: none;
+  font-size: 24px;
+  cursor: pointer;
+}
+
+/* -------------------------------
+   Collections Title
+---------------------------------*/
+.collections {
+  text-align: center;
+  padding: 40px 20px 20px 20px;
+}
+
+.collections h1 {
+  font-size: 36px;
+  color: #222;
+}
+
+/* -------------------------------
+   Search & Filter
+---------------------------------*/
+.controls {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  margin: 20px 0;
+}
+
+.controls input,
+.controls select {
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 16px;
+  width: 250px;
+}
+
+/* -------------------------------
+   Products Section
+---------------------------------*/
+.grid {
+  
+  padding: 20px;
+}
+
+.Men,
+.Women,
+.Kids {
+  margin-bottom: 40px;
+  background: #fff;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+}
+
+.Men-title h1,
+.Women-title h1,
+.Kids-title h1 {
+  margin-bottom: 15px;
+  font-size: 24px;
+  color: #222;
+}
+
+.Men-img,
+.Women-img,
+.kids-img {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 15px;
+}
+
+.Men-img img,
+.Women-img img,
+.kids-img img {
+  width: 100%;
+  height: 380px;
+  object-fit: cover;
+  border-radius: 8px;
+  transition: transform 0.3s ease;
+}
+
+.Men-img img:hover,
+.Women-img img:hover,
+.kids-img img:hover {
+  transform: scale(1.05);
+}
+
+/* -------------------------------
+   Responsive Media Queries
+---------------------------------*/
+
+/* Tablets */
+@media (max-width: 900px) {
+  .navbar-desc {
+    display: none;
+  }
+
+  .menu-icon {
+    display: block;
+  }
+
+  .controls {
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+  }
+
+  .collections h1 {
+    font-size: 28px;
+  }
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+  .collections h1 {
+    font-size: 24px;
+  }
+
+  .controls input,
+  .controls select {
+    width: 90%;
+  }
+
+  .Men-img img,
+  .Women-img img,
+  .kids-img img {
+    height: 200px;
+  }
+}
+</style>

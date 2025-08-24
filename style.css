@@ -1,0 +1,502 @@
+
+
+body {
+    font-family: 'Poppins', sans-serif;
+}
+/*Navbar*/
+.navbar-off{
+   background-color: #1D232C;
+    color: #E2E1E1;
+    padding: 5px;
+    text-align: center;
+    font-size: 1rem;
+}
+.navbar{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 20px;
+  background: #fff;
+  position: relative;
+    cursor: pointer;
+   
+}
+.navbar-title{
+    font-size: medium;
+    font-weight: bold;
+   
+}
+.navbar-desc{
+    display: flex;
+    gap: 20px;
+
+}
+.menu-icon {
+  display: none;
+  font-size: 28px;
+  cursor: pointer;
+}
+
+.navbar-desc a{
+  text-decoration: none;
+  color: inherit;
+}
+
+/*Brands*/
+.brand-items
+{
+    padding: 10px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: space-between;   
+}
+
+.brand-items__h1 {
+    display: flex;
+    flex-direction: column; 
+    align-items: center;
+    width: 100px; 
+}
+
+.brand-items__h1 img{
+ width: 80px;
+ height: auto;
+}
+
+.brand-items__h1 p{
+    margin-top: 5px;
+    font-size: 20px;
+    text-align: center;
+}
+
+.brand-items__h1:hover{
+  transform: translateY(-5px);
+  box-shadow: 0px 6px 15px rgba(0,0,0,0.15);
+}
+
+/* Customer Experience*/
+
+.exp{
+    padding-top: 5px;
+}
+
+.exp-title{
+    padding: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+}
+
+.exp-desc{
+  display: grid;
+  grid-template-columns: repeat(4, 1fr); 
+    gap: 50px;
+    margin: 0 auto;
+}
+
+.exp-desc__h1,.exp-desc__h2,.exp-desc__h3,.exp-desc__h4{
+    
+  background: white;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0px 4px 8px rgba(0,0,0,0.05);
+  text-align: center;
+}
+
+.exp-desc svg{
+  color: #1D232C;
+  margin-bottom: 10px;
+
+}
+
+.exp-desc__h1:hover, 
+.exp-desc__h2:hover, 
+.exp-desc__h3:hover, 
+.exp-desc__h4:hover {
+  transform: translateY(-5px);
+  box-shadow: 0px 6px 15px rgba(0,0,0,0.15);
+}
+
+
+/*Offer*/
+
+.offer {
+    padding-top: 30px;
+    margin-top: 30px;
+    background-color: #1D232C;
+    color: #E2E1E1;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+.offer-img img {
+    width: 500px;
+    border-radius: 10px;
+}
+
+.offer-desc button{
+    border-radius: solid black 2px;
+    cursor: pointer;
+}
+
+.offer-desc h1{
+    font-size: x-large;    
+}
+
+
+.newarrival {
+  padding: 40px;
+}
+
+.newarrival-title h1 {
+  font-size: 2rem;
+  margin-bottom: 20px;
+  font-weight: bold;
+}
+
+.newarrival-img {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 20px;
+}
+
+.newarrival-img div {
+  position: relative;
+  overflow: hidden;
+  border-radius: 12px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  transition: transform 0.3s;
+}
+
+.newarrival-img div:hover {
+  transform: scale(1.05);
+}
+
+.newarrival-img img {
+  width: 100%;
+  height: auto;
+  border-radius: 12px;
+  display: block;
+}
+
+.newarrival-img button {
+  position: absolute;
+  bottom: 15px;
+  left: 50%;
+  transform: translateX(-50%);
+  padding: 10px 20px;
+  border: none;
+  border-radius: 20px;
+  background-color: black;
+  color: white;
+  font-size: 14px;
+  cursor: pointer;
+  opacity: 0;
+  transition: opacity 0.3s, transform 0.3s;
+}
+
+.newarrival-img div:hover button {
+  opacity: 1;
+  transform: translateX(-50%) translateY(-5px);
+}
+
+
+.mostwanted {
+  padding: 40px;
+  
+}
+
+.mostwanted-title h1 {
+  font-size: 2rem;
+  margin-bottom: 20px;
+  font-weight: bold;
+}
+
+.mostwanted-img {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 20px;
+}
+
+.mostwanted-img div {
+  position: relative;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  transition: transform 0.3s;
+}
+
+.mostwanted-img div:hover {
+  transform: scale(1.05);
+}
+
+.mostwanted-img img {
+  width: 100%;
+  height: auto;
+  display: block;
+  border-radius: 12px;
+}
+
+/* SALE tag */
+.mostwanted-img p {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  background: red;
+  color: white;
+  padding: 5px 12px;
+  font-size: 14px;
+  border-radius: 6px;
+  font-weight: bold;
+}
+
+/* Wishlist heart */
+.mostwanted-img svg {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  cursor: pointer;
+  color: #333;
+  background: white;
+  border-radius: 50%;
+  padding: 6px;
+  width: 28px;
+  height: 28px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+  transition: transform 0.3s, color 0.3s;
+}
+
+.mostwanted-img svg:hover {
+  transform: scale(1.2);
+  color: red;
+}
+
+/*NewsLetter*/
+
+.newsletter {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 2rem;
+}
+
+.newsletter form {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap; 
+    width: 100%;
+    justify-content: center;
+}
+
+.newsletter-input {
+    flex: 1;
+    min-width: 250px;
+}
+
+.newsletter-btn {
+    padding: 10px 20px;
+    background-color: #1D232C;
+    color: #E2E1E1;
+}
+
+/*Footer*/
+
+.footer{
+    background-color:  #1D232C;
+    color: white;
+    padding: 20px;
+    margin: 0px;    
+}
+
+.footer p{
+    font-weight: bold;
+}
+
+
+/*Media Queries*/
+
+
+@media screen and (max-width: 600px) {
+  .navbar-desc {
+    display: none; /* completely hide menu in mobile */
+  }
+
+  .menu-icon {
+    display: block; /* show 3-line button instead */
+  }
+
+  /* When clicked, menu will appear */
+  .navbar-desc.active {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    position: absolute;
+    top: 60px;
+    right: 20px;
+    background: #fff;
+    padding: 15px;
+    border-radius: 10px;
+    box-shadow: 0px 4px 8px rgba(0,0,0,0.2);
+    z-index: 1000;
+  }
+}
+
+@media screen and (max-width: 600px) {
+  .brand-title h1 {
+    font-size: 20px;
+  }
+
+  .brand-items {
+    gap: 2px; /* smaller spacing on mobile */
+  }
+
+  .brand-items__h1 {
+    width: 60px; /* smaller blocks for mobile */
+  }
+
+  .brand-items__h1 img {
+    max-width: 50px;
+  }
+
+  .brand-items__h1 p {
+    font-size: 12px;
+  }
+}
+
+@media screen and (max-width: 600px) {
+  .exp-title__head h1 {
+    font-size: 24px;
+  }
+
+  .exp-title__head1 p {
+    font-size: 14px;
+  }
+
+  .exp-desc {
+    grid-template-columns: 1fr; /* Stack one by one */
+  }
+
+  .exp-desc__h1, 
+  .exp-desc__h2, 
+  .exp-desc__h3, 
+  .exp-desc__h4 {
+    padding: 15px;
+  }
+
+  .exp-desc h4 {
+    font-size: 16px;
+  }
+
+  .exp-desc p {
+    font-size: 13px;
+  }
+}
+
+
+@media screen and (max-width: 600px) {
+  .offer {
+    flex-direction: column;   /* stack image & text */
+    text-align: center;
+  }
+
+  .offer-img img {
+    max-width: 80%;
+  }
+
+  .offer-desc {
+    max-width: 100%;
+  }
+
+  .offer-desc h1 {
+    font-size: 24px;
+  }
+
+  .offer-desc p {
+    font-size: 14px;
+  }
+
+  .offer-desc button {
+    width: 50%; /* full-width button on mobile */
+  }
+}
+
+@media screen and (max-width: 600px) {
+  .newsletter {
+    padding: 30px 15px;
+  }
+
+  .newsletter-title {
+    font-size: 24px;
+  }
+
+  .newsletter-desc {
+    font-size: 14px;
+  }
+
+  .newsletter form {
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  .newsletter-input{
+    width: 100%;
+  }
+  .newsletter-btn {
+    width: 50%;
+     /* full-width on mobile */
+  }
+
+  .footer {
+    padding: 30px 15px;
+  }
+
+  .footer-head {
+    font-size: 24px;
+  }
+
+  .footer-desc {
+    font-size: 14px;
+  }
+
+  .footer p:last-child {
+    font-size: 12px;
+  }
+}
+
+@media (max-width: 600px) {
+  .newarrival-img,
+  .mostwanted-img {
+    grid-template-columns: 1fr; /* 1 item in a row */
+  }
+
+  .newarrival-title h1,
+  .mostwanted-title h1 {
+    font-size: 1.5rem;
+  }
+
+  .newarrival-img button {
+    position: static;        /* remove absolute positioning */
+    display: block;
+    margin: 10px auto 0;     /* center below the image */
+    opacity: 1 !important;   /* always visible */
+    transform: none !important;
+    font-size: 14px;
+    padding: 10px 20px;
+  }
+
+  /* Sale tag smaller */
+  .mostwanted-img p {
+    font-size: 12px;
+    padding: 4px 10px;
+  }
+
+  /* Wishlist heart smaller */
+  .mostwanted-img svg {
+    width: 24px;
+    height: 24px;
+    padding: 4px;
+  }
+}
